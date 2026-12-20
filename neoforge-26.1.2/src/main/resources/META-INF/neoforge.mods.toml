@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="MIT"
+issueTrackerURL="https://github.com/INORACLE/Tab-List/issues"
+
+[[mods]]
+modId="tablist"
+version="${version}"
+displayName="TabList"
+displayURL="https://github.com/INORACLE/Tab-List"
+authors="logitechno"
+description='''Customizable tab list header and footer with server placeholders. Server-side only; NeoForge build for Minecraft 26.1.2.'''
+
+[[dependencies.tablist]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.tablist]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="SERVER"

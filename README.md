@@ -1,6 +1,6 @@
-# TabList (Fabric)
+# TabList
 
-A Minecraft mod to customize the player tab list. Originally a NeoForge mod, ported to **Fabric 1.21.1**.
+A Minecraft mod to customize the player tab list. Originally a NeoForge mod, ported to **Fabric 1.21.1** (repository root) and to **NeoForge 26.1.2** (`neoforge-26.1.2/`).
 
 ## Features
 
@@ -20,16 +20,18 @@ A Minecraft mod to customize the player tab list. Originally a NeoForge mod, por
 
 ## Requirements
 
-- Minecraft **1.21.1**
-- [Fabric Loader](https://fabricmc.net/) >= 0.16.0
-- [Fabric API](https://modrinth.com/mod/fabric-api) (any version for 1.21.1)
-- Java 21+
-- *(Optional)* Spark for TPS/MSPT placeholders
+| Loader | Minecraft | Runtime | Java |
+| --- | --- | --- | --- |
+| Fabric | 1.21.1 | Fabric Loader `0.16.0+`, Fabric API | 21+ |
+| NeoForge | 26.1.2 | NeoForge `26.1.2.130` | 25 |
+
+The NeoForge 26.1.2 build drops the Spark dependency: `#TPS` and `#MSPT` are read from the server's own tick timings, so no extra mod is needed.
 
 ## Installation
 
-1. Install [Fabric](https://fabricmc.net/use/) for your server platform.
-2. Drop `tablist-1.0.2.jar` and Fabric API into the `mods` folder.
+Fabric: install [Fabric](https://fabricmc.net/use/) for your server platform, then drop `tablist-1.0.2.jar` and Fabric API into the `mods` folder.
+
+NeoForge 26.1.2: install [NeoForge](https://neoforged.net/) `26.1.2.130` for your server platform, then drop `tablist-neoforge-26.1.2-1.0.3.jar` into the `mods` folder. It is server-side only.
 
 ## Configuration
 
@@ -49,10 +51,11 @@ Edit the strings and restart (or reload) the server. The tab list updates every 
 ```bash
 git clone https://github.com/INORACLE/Tab-List.git
 cd Tab-List
-./gradlew build
+./gradlew build                          # Fabric 1.21.1
+./gradlew -p neoforge-26.1.2 build       # NeoForge 26.1.2
 ```
 
-The built jar will be in `build/libs/`.
+The built jars land in `build/libs/` and `neoforge-26.1.2/build/libs/`. The NeoForge project needs Java 25; the Fabric project needs Java 21.
 
 ## License
 
